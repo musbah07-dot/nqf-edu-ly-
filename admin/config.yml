@@ -1,0 +1,84 @@
+# Control panel for nqf.edu.ly (Decap CMS). Edits are saved to the GitHub repository,
+# and Vercel republishes the site automatically after each save.
+backend:
+  name: github
+  repo: musbah07-dot/nqf-edu-ly-
+  branch: main
+  base_url: https://nqf.edu.ly   # the site address that runs the login helper
+  auth_endpoint: api/auth
+media_folder: img
+public_folder: /img
+locale: ar
+collections:
+  - name: site
+    label: "محتوى الموقع / Site content"
+    files:
+      - name: content
+        label: "كل المحتوى / All content"
+        file: content/site.json
+        format: json
+        fields:
+          - label: "مستويات الإطار / Framework levels"
+            name: levels
+            widget: list
+            summary: "{{fields.title_ar}} — {{fields.title_en}}"
+            fields:
+              - {label: "العنوان (عربي)", name: title_ar}
+              - {label: "Title (English)", name: title_en}
+              - {label: "الوصف (عربي)", name: desc_ar, widget: text}
+              - {label: "Description (English)", name: desc_en, widget: text}
+          - label: "سجل المؤهلات / Qualifications register"
+            name: register
+            widget: list
+            summary: "{{fields.code}} — {{fields.name_ar}}"
+            fields:
+              - {label: "اسم المؤهل (عربي)", name: name_ar}
+              - {label: "Qualification name (English)", name: name_en}
+              - {label: "المستوى / Level", name: level, widget: number, value_type: int, min: 1}
+              - {label: "المؤسسة (عربي)", name: inst_ar}
+              - {label: "Institution (English)", name: inst_en}
+              - {label: "المجال (عربي)", name: field_ar}
+              - {label: "Field (English)", name: field_en}
+              - {label: "الرمز / Code", name: code}
+          - label: "المؤسسات المعتمدة / Institutions"
+            name: institutions
+            widget: list
+            summary: "{{fields.name_ar}}"
+            fields:
+              - {label: "الاسم (عربي)", name: name_ar}
+              - {label: "Name (English)", name: name_en}
+              - {label: "المدينة والنوع (عربي)", name: info_ar}
+              - {label: "City and type (English)", name: info_en}
+              - {label: "معتمدة / Accredited", name: accredited, widget: boolean}
+          - label: "الأخبار / News"
+            name: news
+            widget: list
+            summary: "{{fields.date}} — {{fields.title_ar}}"
+            fields:
+              - {label: "التاريخ / Date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+              - {label: "العنوان (عربي)", name: title_ar}
+              - {label: "Title (English)", name: title_en}
+              - {label: "النص (عربي)", name: body_ar, widget: text}
+              - {label: "Text (English)", name: body_en, widget: text}
+          - label: "ركائز الإطار / About pillars"
+            name: pillars
+            widget: list
+            fields:
+              - {label: "العنوان (عربي)", name: title_ar}
+              - {label: "Title (English)", name: title_en}
+              - {label: "النص (عربي)", name: text_ar, widget: text}
+              - {label: "Text (English)", name: text_en, widget: text}
+          - label: "أنواع الاستفسار / Enquiry types"
+            name: enquiry_types
+            widget: list
+            fields:
+              - {label: "عربي", name: ar}
+              - {label: "English", name: en}
+          - label: "بيانات الاتصال / Contact details"
+            name: contact
+            widget: object
+            fields:
+              - {label: "العنوان (عربي)", name: address_ar, required: false}
+              - {label: "Address (English)", name: address_en, required: false}
+              - {label: "الهاتف / Phone", name: phone, required: false}
+              - {label: "البريد / Email", name: email, required: false}

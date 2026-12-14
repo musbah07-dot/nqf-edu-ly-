@@ -1,0 +1,263 @@
+{
+  "levels": [
+    {
+      "title_ar": "شهادة أساسية",
+      "title_en": "Basic certificate",
+      "desc_ar": "مهارات القراءة والكتابة والحساب الأساسية والعمل تحت إشراف مباشر.",
+      "desc_en": "Foundational literacy and numeracy; works under direct supervision."
+    },
+    {
+      "title_ar": "شهادة التعليم الأساسي",
+      "title_en": "Basic education certificate",
+      "desc_ar": "معرفة عامة ومهارات عملية بسيطة لأداء مهام روتينية.",
+      "desc_en": "General knowledge and simple practical skills for routine tasks."
+    },
+    {
+      "title_ar": "شهادة مهنية أولى",
+      "title_en": "Vocational certificate I",
+      "desc_ar": "مهارات مهنية محددة وأداء مهام معروفة باستقلالية محدودة.",
+      "desc_en": "Specific vocational skills; performs known tasks with limited autonomy."
+    },
+    {
+      "title_ar": "الشهادة الثانوية / مهنية ثانية",
+      "title_en": "Secondary / vocational certificate II",
+      "desc_ar": "معرفة واسعة وحل مشكلات مألوفة وتحمّل مسؤولية عمل الفرد.",
+      "desc_en": "Broad knowledge; solves familiar problems and takes responsibility for own work."
+    },
+    {
+      "title_ar": "دبلوم متوسط",
+      "title_en": "Intermediate diploma",
+      "desc_ar": "معرفة تقنية متخصصة وتطبيقها في سياقات متغيرة.",
+      "desc_en": "Specialised technical knowledge applied in changing contexts."
+    },
+    {
+      "title_ar": "دبلوم عالٍ",
+      "title_en": "Higher diploma",
+      "desc_ar": "معرفة نظرية وتطبيقية متقدمة والإشراف على عمل الآخرين.",
+      "desc_en": "Advanced theoretical and applied knowledge; supervises others."
+    },
+    {
+      "title_ar": "بكالوريوس",
+      "title_en": "Bachelor's degree",
+      "desc_ar": "فهم نقدي لمجال الدراسة وتحليل المشكلات المعقدة واتخاذ القرار.",
+      "desc_en": "Critical understanding of a field; analyses complex problems and decides."
+    },
+    {
+      "title_ar": "دبلوم عالٍ بعد الجامعي",
+      "title_en": "Postgraduate diploma",
+      "desc_ar": "تعمّق متخصص وتطوير الممارسة المهنية.",
+      "desc_en": "Specialised depth and development of professional practice."
+    },
+    {
+      "title_ar": "ماجستير",
+      "title_en": "Master's degree",
+      "desc_ar": "معرفة متقدمة في طليعة المجال والبحث والابتكار المستقل.",
+      "desc_en": "Advanced knowledge at the forefront of a field; independent research and innovation."
+    },
+    {
+      "title_ar": "دكتوراه",
+      "title_en": "Doctorate",
+      "desc_ar": "إنتاج معرفة أصيلة تضيف إلى المجال وقيادة البحث.",
+      "desc_en": "Creates original knowledge that extends the field; leads research."
+    }
+  ],
+  "register": [
+    {
+      "name_ar": "بكالوريوس هندسة البرمجيات",
+      "name_en": "BSc Software Engineering",
+      "level": 7,
+      "inst_ar": "جامعة نموذجية أ — طرابلس",
+      "inst_en": "Sample University A, Tripoli",
+      "field_ar": "تقنية المعلومات",
+      "field_en": "IT",
+      "code": "LQF-7-0142"
+    },
+    {
+      "name_ar": "دبلوم متوسط في الكهرباء الصناعية",
+      "name_en": "Diploma in Industrial Electricity",
+      "level": 5,
+      "inst_ar": "المعهد التقني النموذجي — مصراتة",
+      "inst_en": "Sample Technical Institute, Misrata",
+      "field_ar": "الهندسة",
+      "field_en": "Engineering",
+      "code": "LQF-5-0088"
+    },
+    {
+      "name_ar": "ماجستير إدارة الأعمال",
+      "name_en": "Master of Business Administration",
+      "level": 9,
+      "inst_ar": "جامعة نموذجية ب — بنغازي",
+      "inst_en": "Sample University B, Benghazi",
+      "field_ar": "الإدارة",
+      "field_en": "Business",
+      "code": "LQF-9-0031"
+    },
+    {
+      "name_ar": "بكالوريوس التمريض",
+      "name_en": "BSc Nursing",
+      "level": 7,
+      "inst_ar": "كلية العلوم الصحية النموذجية — سبها",
+      "inst_en": "Sample College of Health Sciences, Sabha",
+      "field_ar": "الصحة",
+      "field_en": "Health",
+      "code": "LQF-7-0207"
+    },
+    {
+      "name_ar": "شهادة مهنية في اللحام",
+      "name_en": "Vocational Certificate in Welding",
+      "level": 3,
+      "inst_ar": "مركز التدريب المهني النموذجي — الزاوية",
+      "inst_en": "Sample Vocational Training Centre, Zawiya",
+      "field_ar": "الصناعة",
+      "field_en": "Industry",
+      "code": "LQF-3-0115"
+    },
+    {
+      "name_ar": "دكتوراه في الكيمياء",
+      "name_en": "PhD Chemistry",
+      "level": 10,
+      "inst_ar": "جامعة نموذجية أ — طرابلس",
+      "inst_en": "Sample University A, Tripoli",
+      "field_ar": "العلوم",
+      "field_en": "Science",
+      "code": "LQF-10-0009"
+    },
+    {
+      "name_ar": "دبلوم عالٍ في المحاسبة",
+      "name_en": "Higher Diploma in Accounting",
+      "level": 6,
+      "inst_ar": "المعهد العالي النموذجي — البيضاء",
+      "inst_en": "Sample Higher Institute, Bayda",
+      "field_ar": "الإدارة",
+      "field_en": "Business",
+      "code": "LQF-6-0064"
+    },
+    {
+      "name_ar": "دبلوم بعد الجامعي في التعليم",
+      "name_en": "Postgraduate Diploma in Education",
+      "level": 8,
+      "inst_ar": "جامعة نموذجية ب — بنغازي",
+      "inst_en": "Sample University B, Benghazi",
+      "field_ar": "التعليم",
+      "field_en": "Education",
+      "code": "LQF-8-0022"
+    }
+  ],
+  "institutions": [
+    {
+      "name_ar": "جامعة نموذجية أ",
+      "name_en": "Sample University A",
+      "info_ar": "طرابلس · جامعة حكومية",
+      "info_en": "Tripoli · Public university",
+      "accredited": true
+    },
+    {
+      "name_ar": "جامعة نموذجية ب",
+      "name_en": "Sample University B",
+      "info_ar": "بنغازي · جامعة حكومية",
+      "info_en": "Benghazi · Public university",
+      "accredited": true
+    },
+    {
+      "name_ar": "المعهد التقني النموذجي",
+      "name_en": "Sample Technical Institute",
+      "info_ar": "مصراتة · معهد تقني",
+      "info_en": "Misrata · Technical institute",
+      "accredited": true
+    },
+    {
+      "name_ar": "كلية العلوم الصحية النموذجية",
+      "name_en": "Sample College of Health Sciences",
+      "info_ar": "سبها · كلية",
+      "info_en": "Sabha · College",
+      "accredited": true
+    },
+    {
+      "name_ar": "المعهد العالي النموذجي",
+      "name_en": "Sample Higher Institute",
+      "info_ar": "البيضاء · معهد عالٍ",
+      "info_en": "Bayda · Higher institute",
+      "accredited": false
+    },
+    {
+      "name_ar": "مركز التدريب المهني النموذجي",
+      "name_en": "Sample Vocational Training Centre",
+      "info_ar": "الزاوية · مركز تدريب",
+      "info_en": "Zawiya · Training centre",
+      "accredited": true
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-01",
+      "title_ar": "إطلاق النسخة التجريبية من سجل المؤهلات",
+      "title_en": "Pilot version of the qualifications register launched",
+      "body_ar": "تتاح الآن للمؤسسات مراجعة بيانات مؤهلاتها قبل النشر العام.",
+      "body_en": "Institutions can now review their qualification data before public release."
+    },
+    {
+      "date": "2026-11-18",
+      "title_ar": "ورشة عمل حول واصفات المستويات",
+      "title_en": "Workshop on level descriptors",
+      "body_ar": "شارك ممثلون عن الجامعات والمعاهد التقنية في مراجعة مسودة الواصفات.",
+      "body_en": "Representatives of universities and technical institutes reviewed the draft descriptors."
+    },
+    {
+      "date": "2026-10-30",
+      "title_ar": "دليل تسكين المؤهلات متاح للتعليق",
+      "title_en": "Qualification placement guide open for comment",
+      "body_ar": "يمكن إرسال الملاحظات عبر نموذج الاتصال حتى نهاية الشهر.",
+      "body_en": "Feedback can be sent through the contact form until the end of the month."
+    }
+  ],
+  "pillars": [
+    {
+      "title_ar": "الشفافية",
+      "title_en": "Transparency",
+      "text_ar": "معلومات واضحة عن كل مؤهل ومستواه ومن يمنحه.",
+      "text_en": "Clear information on every qualification, its level and who awards it."
+    },
+    {
+      "title_ar": "الجودة",
+      "title_en": "Quality",
+      "text_ar": "تسكين مبني على معايير ومراجعة مستقلة.",
+      "text_en": "Placement based on standards and independent review."
+    },
+    {
+      "title_ar": "المرونة",
+      "title_en": "Mobility",
+      "text_ar": "مسارات واضحة بين التعليم التقني والعالي.",
+      "text_en": "Clear routes between technical and higher education."
+    },
+    {
+      "title_ar": "الاعتراف",
+      "title_en": "Recognition",
+      "text_ar": "مقارنة المؤهلات الليبية بالأطر الإقليمية والدولية.",
+      "text_en": "Comparison of Libyan qualifications with regional and international frameworks."
+    }
+  ],
+  "enquiry_types": [
+    {
+      "ar": "استفسار عام",
+      "en": "General enquiry"
+    },
+    {
+      "ar": "تسكين مؤهل",
+      "en": "Qualification placement"
+    },
+    {
+      "ar": "اعتماد مؤسسة",
+      "en": "Institution accreditation"
+    },
+    {
+      "ar": "التحقق من مؤهل",
+      "en": "Verify a qualification"
+    }
+  ],
+  "contact": {
+    "address_ar": "",
+    "address_en": "",
+    "phone": "",
+    "email": "info@nqf.edu.ly"
+  }
+}
