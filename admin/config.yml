@@ -4,7 +4,7 @@ backend:
   name: github
   repo: musbah07-dot/nqf-edu-ly-
   branch: main
-  base_url: https://nqf.edu.ly   # the site address that runs the login helper
+  base_url: https://nqf-edu-ly.vercel.app   # change to https://nqf.edu.ly once the domain is connected
   auth_endpoint: api/auth
 media_folder: img
 public_folder: /img
